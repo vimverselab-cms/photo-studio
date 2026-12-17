@@ -1,0 +1,64 @@
+{
+  "title": "Policies — Ivory & Grain",
+  "description": "Privacy, terms, refunds, booking and delivery policies for Ivory & Grain, a wedding photography and film studio in Dhaka, Bangladesh.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/19613666/pexels-photo-19613666.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Policies — Ivory & Grain",
+    "description": "Privacy, terms, refunds and booking policies, in plain language.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Policies — Ivory & Grain",
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Policies — Ivory & Grain",
+    "description": "Privacy, terms, refunds, booking and delivery policies.",
+    "publisher": {
+      "@type": "PhotographyBusiness",
+      "name": "Ivory & Grain",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "House 27, Road 11, Banani",
+        "addressLocality": "Dhaka",
+        "postalCode": "1213",
+        "addressCountry": "BD"
+      }
+    },
+    "hasPart": [
+      {
+        "@type": "WebPageElement",
+        "name": "Privacy policy",
+        "url": "/policy#privacy"
+      },
+      {
+        "@type": "WebPageElement",
+        "name": "Terms of service",
+        "url": "/policy#terms"
+      },
+      {
+        "@type": "WebPageElement",
+        "name": "Refund policy",
+        "url": "/policy#refund"
+      },
+      {
+        "@type": "WebPageElement",
+        "name": "Booking and delivery policy",
+        "url": "/policy#booking"
+      }
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" id=\"metaThemeColor\" content=\"#FAF6F0\">"
+  ]
+}

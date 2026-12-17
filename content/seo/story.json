@@ -1,0 +1,26 @@
+{
+  "title": "A wedding story — Ivory & Grain",
+  "description": "An editorial wedding album by Ivory & Grain, a photography and film studio in Dhaka, Bangladesh. Browse the photographs, watch the film, and book a similar package.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/13078094/pexels-photo-13078094.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "A wedding story — Ivory & Grain",
+    "description": "An editorial wedding album by Ivory & Grain, Dhaka.",
+    "type": "article"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "A wedding story — Ivory & Grain",
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" id=\"metaThemeColor\" content=\"#FAF6F0\">"
+  ]
+}

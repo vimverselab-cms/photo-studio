@@ -1,0 +1,93 @@
+{
+  "title": "Ivory & Grain — Wedding Photography & Films in Dhaka",
+  "description": "A Dhaka wedding studio photographing the quiet, joyful and unrepeatable. Photography, cinematography and heirloom albums for Bangladeshi weddings. Check your date on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/19613666/pexels-photo-19613666.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Ivory & Grain — Stories, beautifully told.",
+    "description": "Wedding photography and cinematography in Dhaka. Editorial portraits, documentary coverage and films with a soft filmic grade.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Ivory & Grain — Wedding photography & films",
+    "description": "A Dhaka studio for weddings, holud and the families around them."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "PhotographyBusiness",
+    "name": "Ivory & Grain",
+    "description": "Wedding photography and cinematography studio in Dhaka, Bangladesh.",
+    "image": "https://images.pexels.com/photos/19613666/pexels-photo-19613666.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "url": "https://ivoryandgrain.studio/",
+    "telephone": "+8801817807594",
+    "email": "hello@ivoryandgrain.studio",
+    "priceRange": "৳৳৳",
+    "currenciesAccepted": "BDT",
+    "paymentAccepted": "Cash, bKash, bank transfer",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "House 27, Road 11, Banani",
+      "addressLocality": "Dhaka",
+      "addressRegion": "Dhaka",
+      "postalCode": "1213",
+      "addressCountry": "BD"
+    },
+    "areaServed": [
+      {
+        "@type": "City",
+        "name": "Dhaka"
+      },
+      {
+        "@type": "City",
+        "name": "Chattogram"
+      },
+      {
+        "@type": "City",
+        "name": "Cox's Bazar"
+      },
+      {
+        "@type": "Country",
+        "name": "Bangladesh"
+      }
+    ],
+    "openingHours": "Sa-Th 10:00-19:00",
+    "sameAs": [
+      "https://facebook.com/",
+      "https://instagram.com/",
+      "https://youtube.com/"
+    ],
+    "makesOffer": [
+      {
+        "@type": "Offer",
+        "name": "Photography packages",
+        "priceCurrency": "BDT",
+        "price": "85000",
+        "description": "Wedding photography from 6 hours with two photographers."
+      },
+      {
+        "@type": "Offer",
+        "name": "Cinematography packages",
+        "priceCurrency": "BDT",
+        "price": "95000",
+        "description": "Wedding films and social teasers with a two-person cinema crew."
+      },
+      {
+        "@type": "Offer",
+        "name": "Gold Combo",
+        "priceCurrency": "BDT",
+        "price": "225000",
+        "description": "Photography and cinematography together with drone coverage and a printed album."
+      }
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" id=\"metaThemeColor\" content=\"#FAF6F0\">"
+  ]
+}

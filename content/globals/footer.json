@@ -1,0 +1,39 @@
+{
+  "text": "",
+  "columns": [
+    {
+      "title": "Pages",
+      "links": [
+        {
+          "text": "Booking",
+          "href": "/booking",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Home",
+          "href": "/",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Policy",
+          "href": "/policy",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Story",
+          "href": "/story",
+          "target": null,
+          "rel": null,
+          "title": null
+        }
+      ]
+    }
+  ],
+  "copyright": "© Ivory & Grain"
+}

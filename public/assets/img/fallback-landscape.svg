@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Photograph unavailable">
+  <rect width="1200" height="800" fill="#EFE7DB"/>
+  <rect x="32" y="32" width="1136" height="736" fill="none" stroke="#D8C3A5" stroke-width="1"/>
+  <g fill="none" stroke="#B98B82" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="530" y="340" width="140" height="100" rx="10"/>
+    <circle cx="600" cy="390" r="30"/>
+    <path d="M555 340l12-18h66l12 18"/>
+  </g>
+  <text x="600" y="500" text-anchor="middle" font-family="Georgia, serif" font-size="26" letter-spacing="2" fill="#5E574C">IVORY &amp; GRAIN</text>
+  <text x="600" y="532" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" letter-spacing="3" fill="#9A8F7E">PHOTOGRAPH UNAVAILABLE</text>
+</svg>

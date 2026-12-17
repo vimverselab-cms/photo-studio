@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Film poster unavailable">
+  <rect width="1600" height="900" fill="#14110E"/>
+  <rect x="48" y="48" width="1504" height="804" fill="none" stroke="#3A342C" stroke-width="1"/>
+  <g fill="none" stroke="#B98B82" stroke-width="4" stroke-linecap="round">
+    <circle cx="800" cy="440" r="62"/>
+    <path d="M782 408l46 32-46 32z" fill="#B98B82" stroke="none"/>
+  </g>
+  <text x="800" y="560" text-anchor="middle" font-family="Georgia, serif" font-size="30" letter-spacing="3" fill="#D8C3A5">IVORY &amp; GRAIN</text>
+  <text x="800" y="596" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" letter-spacing="4" fill="#9A8F7E">FILM POSTER UNAVAILABLE</text>
+</svg>

@@ -1,0 +1,43 @@
+{
+  "title": "Booking request — Ivory & Grain",
+  "description": "Build your wedding photography and film booking, add your event days and send the request to Ivory & Grain on WhatsApp. No payment is taken online.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/19613666/pexels-photo-19613666.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Build a booking — Ivory & Grain",
+    "description": "Choose a package, add your event days, and send the whole request on WhatsApp. We confirm the date and advance manually.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Build a booking — Ivory & Grain",
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://ivoryandgrain.studio/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Booking request",
+        "item": "https://ivoryandgrain.studio/booking.html"
+      }
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" id=\"metaThemeColor\" content=\"#FAF6F0\">"
+  ]
+}

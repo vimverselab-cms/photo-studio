@@ -1,0 +1,16 @@
+{
+  "name": "Ivory & Grain",
+  "tagline": "",
+  "logo": {
+    "src": "/favicon.svg",
+    "alt": "Ivory & Grain",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "eager"
+  },
+  "email": "",
+  "phone": "",
+  "address": "",
+  "social": []
+}

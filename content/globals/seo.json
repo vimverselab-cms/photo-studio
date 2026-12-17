@@ -1,0 +1,10 @@
+{
+  "siteName": "Ivory & Grain",
+  "titleTemplate": "%s · Ivory & Grain",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "Ivory & Grain",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}
